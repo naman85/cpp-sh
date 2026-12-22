@@ -99,11 +99,11 @@ python3 ./tests/pty_test.py ./build/cpp-sh
 git init -b main
 git add .
 git commit -m "feat: complete cpp-sh custom Unix shell in C++20"
-git remote add origin https://github.com/<your-username>/cpp-sh.git
+git remote add origin https://github.com/naman85/cpp-sh.git
 git push -u origin main
 ```
 
-Update `<your-username>` in the CI badge at the top of this README after pushing. To generate an animated terminal demo GIF using [VHS](https://github.com/charmbracelet/vhs):
+Update `naman85` in the CI badge at the top of this README after pushing. To generate an animated terminal demo GIF using [VHS](https://github.com/charmbracelet/vhs):
 ```bash
 vhs demo.tape   # outputs docs/demo.gif
 ```
